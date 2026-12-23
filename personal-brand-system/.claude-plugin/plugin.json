@@ -1,0 +1,8 @@
+{
+  "name": "personal-brand-system",
+  "version": "1.0.0",
+  "description": "Builds a personal branding system from your own photo or logo: colours, fonts, reaction cutouts, social banners, and a PDF and Markdown guide.",
+  "author": { "name": "Entkan-Ai" },
+  "repository": "https://github.com/Entkan-Ai/claude-skills",
+  "keywords": ["branding", "design-system", "personal-brand", "banners"]
+}
